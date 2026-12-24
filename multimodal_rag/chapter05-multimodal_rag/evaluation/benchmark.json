@@ -1,0 +1,72 @@
+[
+  {
+    "id": "q01",
+    "question": "公司的年假有几天？",
+    "expected_sources": ["公司规章制度.docx", "考勤休假细则.md"],
+    "expected_keywords": ["年休假", "5天"],
+    "type": "text"
+  },
+  {
+    "id": "q02",
+    "question": "病假需要什么证明？",
+    "expected_sources": ["公司规章制度.docx", "考勤休假细则.md"],
+    "expected_keywords": ["诊断证明", "病假"],
+    "type": "text"
+  },
+  {
+    "id": "q03",
+    "question": "迟到怎么处理？",
+    "expected_sources": ["公司规章制度.docx", "考勤休假细则.md"],
+    "expected_keywords": ["迟到", "绩效"],
+    "type": "text"
+  },
+  {
+    "id": "q04",
+    "question": "公司什么时候发工资？",
+    "expected_sources": ["公司规章制度.docx", "薪酬福利说明.md"],
+    "expected_keywords": ["10日", "工资"],
+    "type": "text"
+  },
+  {
+    "id": "q05",
+    "question": "员工薪酬由哪些部分组成？",
+    "expected_sources": ["公司规章制度.docx", "薪酬福利说明.md"],
+    "expected_keywords": ["基本工资", "绩效"],
+    "type": "text"
+  },
+  {
+    "id": "q06",
+    "question": "保密义务包括哪些内容？",
+    "expected_sources": ["公司规章制度.docx"],
+    "expected_keywords": ["商业秘密", "保密"],
+    "type": "text"
+  },
+  {
+    "id": "q07",
+    "question": "新员工入职需要提交哪些材料？",
+    "expected_sources": ["公司规章制度.docx", "员工入职指南.md"],
+    "expected_keywords": ["身份证", "离职证明"],
+    "type": "text"
+  },
+  {
+    "id": "q08",
+    "question": "试用期最长可以有多长？",
+    "expected_sources": ["公司规章制度.docx", "员工入职指南.md"],
+    "expected_keywords": ["试用期", "六个月"],
+    "type": "text"
+  },
+  {
+    "id": "q09",
+    "question": "请假的审批流程是什么？",
+    "expected_sources": ["考勤休假细则.md", "请假流程图.png"],
+    "expected_keywords": ["请假", "审批"],
+    "type": "text"
+  },
+  {
+    "id": "q10",
+    "question": "公司有哪些员工福利？",
+    "expected_sources": ["员工福利手册.pdf", "薪酬福利说明.md"],
+    "expected_keywords": ["福利", "体检"],
+    "type": "text"
+  }
+]

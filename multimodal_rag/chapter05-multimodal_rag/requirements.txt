@@ -1,0 +1,27 @@
+# 魔乐昇腾 Gradio 空间依赖（torch / torch_npu / openmind 由基础镜像提供，勿在此安装）
+# 推荐基础环境：openeuler-python3.10-cann8.0.rc3.beta1-pytorch2.1.0-openmind1.0.0
+# 固定 Gradio 4.44.x，避免 gradio_client 解析 additionalProperties:true 时崩溃
+gradio==4.44.1
+gradio-client==1.3.0
+accelerate>=0.28.0
+# 默认 BGE + Qwen2.5 组合与 openmind 官方约束一致（transformers<=4.45.2）
+# 注意：镜像为 PyTorch 2.1；勿升级 torch
+transformers>=4.39.2,<=4.45.2
+sentencepiece>=0.1.98
+einops>=0.8.0
+openai>=1.30.0
+numpy>=1.24.0,<2.0.0
+pypdf>=4.0.0
+fpdf2>=2.7.0
+python-docx>=1.1.0
+Pillow>=10.0.0
+plotly>=5.18.0
+rank-bm25>=0.2.2
+jieba>=0.42.1
+python-dotenv>=1.0.0
+chromadb>=0.5.0
+# 图片 Caption 本地 OCR（上传截图等无 .caption.txt 的图片时必需）
+rapidocr-onnxruntime>=1.3.0
+# 本机 local_api 后端：Hugging Face Embedding / Rerank。
+# 本机还需按设备安装 PyTorch（CPU 或 CUDA 版本）；魔乐空间镜像已内置 torch。
+sentence-transformers>=3.0.0,<4.0.0
